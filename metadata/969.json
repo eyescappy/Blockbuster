@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #969",
+  "description": "Blokki #969 — Peach Vampire Girl. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/969.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Vampire Girl"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Peach"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Flower Crown"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Checker Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Kimono"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Smug"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

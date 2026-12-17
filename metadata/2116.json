@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #2116",
+  "description": "Blokki #2116 — Pink Sphinx. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/2116.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Sphinx"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Pink"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Witch Hat"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Crescent Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Varsity Jacket"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Grinning"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

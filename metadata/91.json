@@ -1,0 +1,24 @@
+{
+  "name": "Blokki #91",
+  "description": "Blokki #91 — Amber Sheriff Bull. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/91.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Sheriff Bull"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

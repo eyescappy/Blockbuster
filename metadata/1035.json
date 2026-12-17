@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1035",
+  "description": "Blokki #1035 — Slate Cowboy. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1035.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Cowboy"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Slate"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Curls"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Sleepy Eyes"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cape"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Arrogant"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

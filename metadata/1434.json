@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1434",
+  "description": "Blokki #1434 — Crimson Gargoyle. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1434.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Gargoyle"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Crimson"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Checker Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Puffer Jacket"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Winking"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

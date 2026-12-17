@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1968",
+  "description": "Blokki #1968 — Forest Sheriff Bull. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1968.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Sheriff Bull"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Forest"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Knight Helmet"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Star Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Overalls"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Annoyed"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

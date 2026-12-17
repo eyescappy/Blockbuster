@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #235",
+  "description": "Blokki #235 — Mint Demon. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/235.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Demon"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Mint"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Pirate Hat"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Aviators"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cape"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Arrogant"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

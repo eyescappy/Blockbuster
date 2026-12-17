@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1291",
+  "description": "Blokki #1291 — Teal Octopus. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1291.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Octopus"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Teal"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Afro"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Crescent Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cape"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Arrogant"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

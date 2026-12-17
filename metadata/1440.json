@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1440",
+  "description": "Blokki #1440 — Crimson Orc. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1440.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Orc"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Crimson"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Horns"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Sleepy Eyes"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Overalls"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Annoyed"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

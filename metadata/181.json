@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #181",
+  "description": "Blokki #181 — Mint Panda. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/181.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Panda"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Mint"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Afro"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Crescent Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Suit"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Bored"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

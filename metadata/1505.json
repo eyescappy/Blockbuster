@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1505",
+  "description": "Blokki #1505 — Silver Devil. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1505.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Devil"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Silver"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Chef Hat"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Butterfly Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Chain And Jacket"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Smug"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

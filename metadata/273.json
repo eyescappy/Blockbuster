@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #273",
+  "description": "Blokki #273 — Cobalt Flamingo. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/273.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Flamingo"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Cobalt"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Cowboy Hat"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Star Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Chain And Jacket"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Smug"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

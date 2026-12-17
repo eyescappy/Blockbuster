@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1788",
+  "description": "Blokki #1788 — Bronze Seahorse. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1788.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Seahorse"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Bronze"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Knight Helmet"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Star Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sweater"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Grinning"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

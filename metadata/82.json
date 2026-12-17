@@ -1,0 +1,24 @@
+{
+  "name": "Blokki #82",
+  "description": "Blokki #82 — Teal Crocodile. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/82.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Crocodile"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Teal"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

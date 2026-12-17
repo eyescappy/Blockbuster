@@ -1,0 +1,24 @@
+{
+  "name": "Blokki #26",
+  "description": "Blokki #26 — Honey Twintails. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/26.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Twintails"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Honey"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

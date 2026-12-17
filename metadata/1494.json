@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1494",
+  "description": "Blokki #1494 — Silver Sheriff Bull. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1494.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Sheriff Bull"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Silver"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Checker Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Scarf"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Sleepy"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

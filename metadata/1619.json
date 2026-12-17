@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1619",
+  "description": "Blokki #1619 — Magenta Yeti. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1619.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Yeti"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Magenta"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Samurai Helmet"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Shutter Shades"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sailor Outfit"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Arrogant"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #302",
+  "description": "Blokki #302 — Cobalt Angel. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/302.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Angel"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Cobalt"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Dreads"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Visor"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Armor"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Sleepy"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

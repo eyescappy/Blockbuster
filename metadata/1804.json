@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1804",
+  "description": "Blokki #1804 — Bronze Mecha. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1804.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Mecha"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Bronze"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Cap"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Spiral Eyes"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sweater"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Grinning"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

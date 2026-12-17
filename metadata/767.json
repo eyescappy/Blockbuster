@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #767",
+  "description": "Blokki #767 — Scarlet Knight. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/767.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Scarlet"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Hood"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Visor"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Hoodie"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Grimacing"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

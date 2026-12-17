@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1089",
+  "description": "Blokki #1089 — Golden Sphinx. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1089.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Sphinx"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Golden"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Flower Crown"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Checker Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Chain And Jacket"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Smug"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

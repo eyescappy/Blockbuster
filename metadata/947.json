@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #947",
+  "description": "Blokki #947 — Peach Wasp. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/947.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Wasp"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Peach"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Hood"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Visor"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sailor Outfit"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Arrogant"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

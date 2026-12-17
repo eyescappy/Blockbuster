@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1598",
+  "description": "Blokki #1598 — Olive Orc. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1598.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Orc"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Olive"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Party Hat"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Glowing Eyes"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Armor"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Sleepy"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1748",
+  "description": "Blokki #1748 — Cyan Pirate. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1748.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Pirate"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Cyan"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Party Hat"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Glowing Eyes"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Varsity Jacket"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Grinning"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

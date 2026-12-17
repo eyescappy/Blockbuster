@@ -1,0 +1,24 @@
+{
+  "name": "Blokki #79",
+  "description": "Blokki #79 — Coral Butterfly. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/79.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Butterfly"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Coral"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #618",
+  "description": "Blokki #618 — Emerald Angel. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/618.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Angel"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Emerald"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Knight Helmet"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Star Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Puffer Jacket"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Winking"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1976",
+  "description": "Blokki #1976 — Forest Wyvern. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1976.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Wyvern"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Forest"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Antennae"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Round Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Tuxedo"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Annoyed"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Blokki #1591",
+  "description": "Blokki #1591 — Olive Lion. One of 2,222 voxel builders standing on a lime-green halo, each watched over by a tiny foreman on its shoulder.",
+  "image": "https://blokki.fun/nft/1591.webp",
+  "external_url": "https://blokki.fun/",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Lion"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Olive"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "Afro"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Crescent Glasses"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Robe"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Grimacing"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Lime Halo"
+    },
+    {
+      "trait_type": "Shoulder Builder",
+      "value": "Tiny Foreman"
+    }
+  ]
+}
