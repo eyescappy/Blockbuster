@@ -1,0 +1,49 @@
+name: Decode images and build metadata
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "b64/**"
+      - "trait-plan.csv"
+      - "scripts/build_collection.py"
+      - ".github/workflows/decode-and-metadata.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: decode-and-metadata
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Decode b64 images and build metadata
+        env:
+          COLLECTION_NAME: ${{ vars.COLLECTION_NAME || 'Blokki' }}
+          IMAGE_BASE_URL: ${{ vars.IMAGE_BASE_URL || 'https://blokki.fun/nft' }}
+          EXTERNAL_URL: ${{ vars.EXTERNAL_URL || 'https://blokki.fun/' }}
+        run: python3 scripts/build_collection.py
+
+      - name: Commit generated nft/ and metadata/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nft metadata
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Decode b64 to nft/ and build metadata [skip ci]"
+          git push
