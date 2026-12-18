@@ -40,6 +40,19 @@
   .mono{font-family:ui-monospace,"Courier New",monospace}
 
   .rainbow-bar{height:10px;background:var(--rainbow)}
+  /* Voxel brick pattern overlay */
+  .hero::before,#mint::before,#checker::before,#how::before,#faq::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(circle at 28px 28px, rgba(255,255,255,.5) 0 9px, rgba(33,21,7,.16) 10px 13px, transparent 14px),
+      linear-gradient(rgba(33,21,7,.16) 3px, transparent 3px),
+      linear-gradient(90deg, rgba(33,21,7,.16) 3px, transparent 3px);
+    background-size:56px 56px,56px 56px,56px 56px;
+  }
+  #mint,#checker,#how,#faq{position:relative}
+  #mint>.wrap,#checker>.wrap,#how>.wrap,#faq>.wrap{position:relative;z-index:1}
+  .hero>.wrap{position:relative;z-index:1}
+
   header{position:sticky;top:0;z-index:60;background:rgba(255,253,244,.94);backdrop-filter:blur(8px);border-bottom:3px solid var(--ink)}
   .nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:12px}
   .logo{display:flex;align-items:center;gap:11px;text-decoration:none}
