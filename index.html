@@ -130,6 +130,26 @@
       repeating-linear-gradient(45deg,rgba(255,255,255,.35) 0 26px,transparent 26px 52px),
       linear-gradient(150deg,#e1ecff,#bcd6ff);
     border-bottom:3px solid var(--ink)}
+  #gtd{background:
+      radial-gradient(circle at 92% 4%,rgba(255,217,59,.55),transparent 44%),
+      radial-gradient(circle at 4% 96%,rgba(255,46,136,.4),transparent 44%),
+      radial-gradient(rgba(255,255,255,.5) 3px,transparent 3.8px),
+      linear-gradient(150deg,#3a1650,#211507);
+    background-size:auto,auto,34px 34px,auto;color:var(--cream);border-bottom:3px solid var(--ink);position:relative}
+  #gtd::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(circle at 28px 28px, rgba(255,255,255,.22) 0 9px, rgba(0,0,0,.35) 10px 13px, transparent 14px),
+      linear-gradient(rgba(255,246,220,.14) 3px, transparent 3px),
+      linear-gradient(90deg, rgba(255,246,220,.14) 3px, transparent 3px);
+    background-size:56px 56px,56px 56px,56px 56px}
+  #gtd>.wrap{position:relative;z-index:1}
+  #gtd .lead{color:var(--cream)}
+  .gtd-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  @media(max-width:860px){.gtd-grid{grid-template-columns:1fr}}
+  .gtd-steps{display:grid;gap:14px}
+  .gtd-step{display:flex;gap:14px;align-items:flex-start;background:rgba(255,246,220,.1);border:3px solid rgba(255,246,220,.85);border-radius:18px;padding:16px 18px;font-weight:800;line-height:1.5}
+  .gtd-step .n{flex:none;width:40px;height:40px;border-radius:50%;border:3px solid var(--ink);display:inline-flex;align-items:center;justify-content:center;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:19px;color:var(--ink);box-shadow:3px 3px 0 rgba(0,0,0,.6)}
+  #gtdMsg{font-weight:900;margin-top:14px;line-height:1.5}
   #how{background:
       radial-gradient(circle at 94% 8%,rgba(255,46,136,.42),transparent 44%),
       radial-gradient(circle at 4% 96%,rgba(139,61,255,.34),transparent 44%),
@@ -218,7 +238,9 @@
     </a>
     <nav class="nav-links">
       <a href="#mint">Mint</a>
-      <a href="#how">How to mint</a>
+      <a href="#gtd">Submit GTD</a>
+      <a href="#gtd">Submit GTD</a>
+    <a href="#how">How to mint</a>
       <a href="#faq">Guide</a>
       <a href="whitepaper.html">Whitepaper</a>
       <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener">X ↗</a>
@@ -297,6 +319,34 @@
   </div>
 </section>
 
+
+<section id="gtd">
+  <div class="wrap">
+    <span class="kicker" style="background:var(--yellow)">🎟️ GTD Free Mint</span>
+    <h2>Submit your GTD wallet</h2>
+    <p class="lead">Want a guaranteed free mint spot? Drop your wallet here, then post it on X so the foreman can pick you. No wallet = no spot.</p>
+    <div class="gtd-grid">
+      <div class="gtd-steps">
+        <div class="gtd-step"><span class="n" style="background:var(--yellow)">1</span><span>Follow <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener"><b>@BlokkiNft</b></a> on X</span></div>
+        <div class="gtd-step"><span class="n" style="background:var(--teal)">2</span><span>Like + Retweet the pinned GTD post</span></div>
+        <div class="gtd-step"><span class="n" style="background:var(--pink)">3</span><span>Quote it with your favorite Blokki trait</span></div>
+        <div class="gtd-step"><span class="n" style="background:var(--lime)">4</span><span>Submit your wallet below 👇</span></div>
+      </div>
+      <div class="card" style="color:var(--ink)">
+        <label class="small" for="gtdWallet">Your wallet (Robinhood Chain / EVM)</label>
+        <input type="text" id="gtdWallet" placeholder="0x..." autocomplete="off" spellcheck="false">
+        <label class="small" for="gtdX">Your X username</label>
+        <input type="text" id="gtdX" placeholder="@yourhandle" autocomplete="off" spellcheck="false">
+        <div class="stack">
+          <button class="btn pink" id="gtdSubmit">🎟️ Submit GTD</button>
+          <button class="btn light" id="gtdCopy">Copy my entry</button>
+        </div>
+        <p id="gtdMsg"></p>
+        <p class="note">Submit opens X with your entry ready to post under the GTD thread. The foreman picks the best builders from the replies.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="how">
   <div class="wrap">
@@ -420,6 +470,41 @@ async function connect() {
 }
 document.getElementById("connectBtn").onclick = connect;
 document.getElementById("connectBtnTop").onclick = connect;
+
+
+/* GTD submit */
+const gtdMsg = document.getElementById("gtdMsg");
+function gtdEntry() {
+  const wallet = document.getElementById("gtdWallet").value.trim();
+  let x = document.getElementById("gtdX").value.trim();
+  if (x && !x.startsWith("@")) x = "@" + x;
+  return { wallet, x };
+}
+function gtdValid(wallet) { return /^0x[0-9a-fA-F]{40}$/.test(wallet); }
+document.getElementById("gtdSubmit").onclick = () => {
+  const { wallet, x } = gtdEntry();
+  if (!gtdValid(wallet)) { gtdMsg.textContent = "⚠️ Wallet address is not valid — it must start with 0x and be 42 characters."; return; }
+  if (!x) { gtdMsg.textContent = "⚠️ Add your X username so the foreman can find you."; return; }
+  localStorage.setItem("blokki-gtd", JSON.stringify({ wallet, x, at: Date.now() }));
+  const text = "🧱 BLOKKI GTD FREE MINT 🧱\n\nI'm in, foreman! 👷\n\nX: " + x + "\nWallet: " + wallet + "\n\n2,222 voxel builders on Robinhood Chain. Built block by block.\n\n@BlokkiNft #Blokki #RobinhoodChain #GTD";
+  gtdMsg.textContent = "✅ Saved! Opening X — post your entry under the GTD thread to lock it in.";
+  window.open("https://x.com/intent/post?text=" + encodeURIComponent(text), "_blank");
+};
+document.getElementById("gtdCopy").onclick = async () => {
+  const { wallet, x } = gtdEntry();
+  if (!gtdValid(wallet)) { gtdMsg.textContent = "⚠️ Wallet address is not valid — it must start with 0x and be 42 characters."; return; }
+  const text = "BLOKKI GTD — " + (x || "@") + " — " + wallet;
+  try { await navigator.clipboard.writeText(text); gtdMsg.textContent = "✅ Copied! Paste it in the GTD thread replies."; }
+  catch (e) { gtdMsg.textContent = text; }
+};
+try {
+  const saved = JSON.parse(localStorage.getItem("blokki-gtd") || "null");
+  if (saved) {
+    document.getElementById("gtdWallet").value = saved.wallet || "";
+    document.getElementById("gtdX").value = saved.x || "";
+    gtdMsg.textContent = "✅ Your GTD entry is saved on this device.";
+  }
+} catch (e) {}
 
 mintBtn.onclick = () => {
   if (!CONFIG.contractAddress) return;
