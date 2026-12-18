@@ -1,0 +1,6 @@
+{
+  "published": false,
+  "updated": null,
+  "note": "Blokki GTD allowlist. Fill wallets with the final GTD wallet addresses and set published to true to activate the GTD checker on blokki.xyz.",
+  "wallets": []
+}
