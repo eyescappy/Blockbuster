@@ -4,85 +4,110 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BLOKKI — 2,222 Voxel Builders on Robinhood Chain</title>
-<meta name="description" content="Blokki is a collection of 2,222 voxel builders on a lime-green halo, each watched over by a tiny foreman. Built block by block on Robinhood Chain.">
+<meta name="description" content="Blokki is a collection of 2,222 voxel builders, each watched over by a tiny foreman. Built block by block on Robinhood Chain.">
 <meta property="og:title" content="BLOKKI — 2,222 Voxel Builders">
-<meta property="og:description" content="Each one watched over by a tiny foreman. Built block by block on Robinhood Chain.">
+<meta property="og:description" content="Every Blokki has a foreman. Built block by block on Robinhood Chain.">
 <meta property="og:image" content="https://blokki.fun/nft/101.webp">
 <link rel="icon" href="nft/101.webp">
 <style>
   :root{
-    --lime:#9cca02; --lime-dark:#7aa800; --ink:#123d14; --cream:#fff8d6;
-    --paper:#f7ffd9; --red:#e63946; --teal:#12b5c9; --pink:#ff2e88; --orange:#ff8c1a;
+    --cream:#fff6dc; --lime:#9cca02; --lime-soft:#cde86b; --ink:#211507;
+    --yellow:#ffd93b; --pink:#f78fb8; --pink-soft:#ffd9e8; --blue-soft:#d9e4ea;
+    --orange:#ff9e2c; --red:#e63946; --teal:#12b5c9; --magenta:#ff2e88;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--lime);color:var(--ink);overflow-x:hidden}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
   a{color:inherit}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  .mono{font-family:ui-monospace,"Courier New",monospace}
 
-  header{position:sticky;top:0;z-index:50;background:rgba(156,202,2,.92);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
-  .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:12px;flex-wrap:wrap}
-  .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:26px;letter-spacing:1px;text-decoration:none}
-  .logo img{width:44px;height:44px;border-radius:10px;border:3px solid var(--ink)}
-  .nav-links{display:flex;gap:18px;font-weight:700;flex-wrap:wrap}
-  .nav-links a{text-decoration:none}
-  .nav-links a:hover{text-decoration:underline}
-  .btn{display:inline-block;background:var(--ink);color:var(--cream);font-weight:800;padding:12px 22px;border-radius:14px;border:3px solid var(--ink);text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--ink);transition:transform .08s}
-  .btn:hover{transform:translateY(-2px)}
-  .btn:active{transform:translateY(2px);box-shadow:none}
+  header{background:var(--cream);border-bottom:2px solid var(--ink)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:12px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:24px;letter-spacing:1px;text-decoration:none}
+  .logo img{width:42px;height:42px;border-radius:12px;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+  .nav-right{display:flex;align-items:center;gap:10px}
+  .btn{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:800;padding:12px 22px;border-radius:14px;border:3px solid var(--ink);text-decoration:none;cursor:pointer;box-shadow:5px 5px 0 var(--ink);transition:transform .08s,box-shadow .08s;font-size:16px}
+  .btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--ink)}
+  .btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--ink)}
+  .btn.dark{background:var(--ink);color:var(--cream)}
   .btn.light{background:var(--cream);color:var(--ink)}
-  .btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
+  .btn:disabled{opacity:.55;cursor:not-allowed}
+  .burger{width:46px;height:46px;border-radius:12px;border:3px solid var(--ink);background:var(--cream);font-size:22px;font-weight:900;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+  .menu{display:none;background:var(--cream);border:3px solid var(--ink);border-radius:16px;box-shadow:6px 6px 0 var(--ink);padding:14px 18px;margin:0 24px 16px}
+  .menu.open{display:block}
+  .menu a{display:block;padding:9px 4px;font-weight:800;text-decoration:none;border-bottom:1px solid rgba(33,21,7,.15)}
+  .menu a:last-child{border-bottom:none}
 
-  .hero{position:relative;text-align:center;padding:64px 0 40px}
-  .hero .halo{position:absolute;left:50%;top:40px;transform:translateX(-50%);width:560px;height:560px;max-width:92vw;max-height:92vw;background:var(--cream);border-radius:50%;opacity:.85;z-index:0}
-  .hero>*{position:relative;z-index:1}
-  .hero h1{font-size:clamp(56px,11vw,124px);font-weight:900;letter-spacing:2px;line-height:1;text-shadow:5px 5px 0 var(--cream)}
-  .hero h1 .b1{color:var(--red)} .hero h1 .b2{color:var(--teal)} .hero h1 .b3{color:var(--ink)}
-  .hero h1 .b4{color:var(--pink)} .hero h1 .b5{color:var(--orange)} .hero h1 .b6{color:#f5c400}
-  .hero p.tag{font-size:clamp(18px,3vw,26px);font-weight:700;margin:18px auto 8px;max-width:720px}
-  .hero p.sub{font-size:17px;margin:0 auto 26px;max-width:640px}
-  .hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:36px}
-  .hero-row{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
-  .hero-row img{width:min(200px,42vw);aspect-ratio:1;object-fit:cover;border-radius:18px;border:4px solid var(--ink);box-shadow:0 6px 0 rgba(18,61,20,.35);background:var(--lime)}
-  .stats{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:38px 0 6px}
-  .stat{background:var(--cream);border:3px solid var(--ink);border-radius:16px;padding:14px 22px;min-width:150px;box-shadow:0 4px 0 var(--ink)}
-  .stat b{display:block;font-size:28px}
-  .stat span{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px}
+  .hero{position:relative;background:var(--lime);background-image:radial-gradient(rgba(255,246,220,.35) 2px,transparent 2.5px);background-size:26px 26px;border-bottom:3px solid var(--ink);text-align:center;padding:54px 0 0;overflow:hidden}
+  .hero h1{font-size:clamp(64px,14vw,150px);font-weight:900;letter-spacing:2px;line-height:.95;-webkit-text-stroke:3px var(--ink);text-shadow:6px 6px 0 var(--ink)}
+  .hero h1 .b1{color:var(--red)} .hero h1 .b2{color:var(--teal)} .hero h1 .b3{color:var(--cream)}
+  .hero h1 .b4{color:var(--magenta)} .hero h1 .b5{color:var(--orange)} .hero h1 .b6{color:var(--yellow)}
+  .hero .tag{font-size:clamp(20px,4vw,30px);font-weight:800;line-height:1.35;margin:22px auto 26px}
+  .hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;padding:0 16px}
+  .hero-char{position:relative;width:min(480px,88vw);margin:34px auto 0}
+  .hero-char img.main{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:4px solid var(--ink);border-bottom:none;border-radius:24px 24px 0 0;background:var(--lime)}
+  .shuffle{position:absolute;right:-14px;bottom:22px;width:58px;height:58px;border-radius:50%;border:3px solid var(--ink);background:var(--cream);font-size:26px;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+  .shuffle:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+  .sticker{position:absolute;border:3px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink);object-fit:cover;background:var(--lime)}
+  .sticker.s1{width:92px;height:92px;left:4%;top:120px;transform:rotate(-8deg)}
+  .sticker.s2{width:92px;height:92px;right:4%;top:170px;transform:rotate(7deg)}
+  @media(max-width:640px){.sticker{display:none}}
 
-  section{padding:56px 0}
-  h2{font-size:clamp(32px,5vw,48px);font-weight:900;text-align:center;margin-bottom:10px}
-  .lead{text-align:center;max-width:680px;margin:0 auto 34px;font-size:17px}
+  .stats{background:var(--ink);color:var(--cream)}
+  .stats .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .stat{padding:18px 10px;text-align:center;font-weight:900;letter-spacing:1px;font-size:clamp(15px,3vw,20px);text-transform:uppercase}
+  .stat .ast{margin-right:8px}
+  .stat:nth-child(1) .ast{color:var(--yellow)} .stat:nth-child(2) .ast{color:var(--pink)}
+  .stat:nth-child(3) .ast{color:var(--lime-soft)} .stat:nth-child(4) .ast{color:var(--orange)}
 
-  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
-  .card{background:var(--cream);border:3px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:0 5px 0 var(--ink)}
-  .card img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:var(--lime)}
-  .card .meta{padding:12px 14px;font-weight:800}
-  .card .meta small{display:block;font-weight:600;opacity:.75}
+  section{padding:52px 0 8px}
+  h2{font-size:clamp(34px,6vw,48px);font-weight:900;letter-spacing:-.5px;margin-bottom:8px}
+  .lead{font-size:18px;font-weight:600;line-height:1.5;margin-bottom:24px}
+  .card{position:relative;background:var(--cream);border:3px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:26px;margin-bottom:28px}
+  .card.blue{background:var(--blue-soft)}
+  .card.pink{background:var(--pink-soft)}
+  .card .corner{position:absolute;top:-26px;right:18px;width:76px;height:76px;border-radius:18px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);object-fit:cover;transform:rotate(6deg);background:var(--lime)}
+  .stack{display:grid;gap:14px;margin-bottom:8px}
+  .stack .btn{text-align:center;width:100%}
 
-  .mint-box{background:var(--cream);border:4px solid var(--ink);border-radius:24px;box-shadow:0 8px 0 var(--ink);max-width:640px;margin:0 auto;padding:30px;text-align:center}
-  .phase{display:inline-block;background:var(--pink);color:#fff;font-weight:900;padding:6px 16px;border-radius:999px;border:3px solid var(--ink);margin-bottom:16px}
-  .supply{font-size:20px;font-weight:800;margin-bottom:6px}
-  .bar{height:20px;border:3px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin:12px 0 22px}
-  .bar>i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--lime) 0 14px,var(--lime-dark) 14px 28px)}
-  .stepper{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:20px}
-  .stepper button{width:48px;height:48px;font-size:26px;font-weight:900;border-radius:14px;border:3px solid var(--ink);background:#fff;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
-  .stepper output{font-size:34px;font-weight:900;min-width:56px}
-  .mint-note{font-size:14px;margin-top:14px;opacity:.85}
-  #walletStatus{font-weight:700;margin-bottom:14px;word-break:break-all}
+  .phase-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 2px;border-top:1px solid rgba(33,21,7,.2);flex-wrap:wrap}
+  .phase-row b{font-size:18px}
+  .phase-row .when{font-size:14px;opacity:.85}
+  .badge{display:inline-block;padding:4px 14px;border-radius:999px;border:2px solid var(--ink);font-weight:800;font-size:13px;background:#fff}
+  .badge.soon{background:var(--yellow)}
+  .badge.tba{background:var(--blue-soft)}
+  .supply{font-weight:900;font-size:20px;margin:6px 0 4px}
+  .bar{height:20px;border:3px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin:10px 0 18px}
+  .bar>i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--lime) 0 14px,#7aa800 14px 28px)}
+  .stepper{display:flex;align-items:center;justify-content:center;gap:16px;margin:8px 0 18px}
+  .stepper button{width:50px;height:50px;font-size:26px;font-weight:900;border-radius:14px;border:3px solid var(--ink);background:#fff;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+  .stepper output{font-size:34px;font-weight:900;min-width:56px;text-align:center}
+  #walletStatus{font-weight:700;text-align:center;margin-bottom:14px;word-break:break-all}
+  .note{font-size:14px;margin-top:14px;line-height:1.5}
 
-  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-  .step{background:var(--paper);border:3px solid var(--ink);border-radius:18px;padding:22px;box-shadow:0 5px 0 var(--ink)}
-  .step b.num{display:inline-flex;width:38px;height:38px;align-items:center;justify-content:center;background:var(--ink);color:var(--cream);border-radius:50%;font-size:19px;margin-bottom:12px}
-  .step h3{margin-bottom:8px}
+  label.small{display:block;font-size:13px;font-weight:900;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+  input[type=text]{width:100%;font-size:24px;font-weight:800;padding:14px 16px;border:3px solid var(--ink);border-radius:14px;background:#fff;box-shadow:4px 4px 0 var(--ink);margin-bottom:12px;font-family:inherit}
+  .help{font-size:14px;margin-bottom:18px}
+  #checkResult{display:none;margin-top:20px;text-align:center}
+  #checkResult img{width:min(300px,80vw);aspect-ratio:1;object-fit:cover;border:4px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);background:var(--lime)}
+  #checkResult p{font-weight:800;margin-top:14px}
 
-  .faq{max-width:760px;margin:0 auto}
-  details{background:var(--cream);border:3px solid var(--ink);border-radius:16px;padding:16px 20px;margin-bottom:12px;box-shadow:0 4px 0 var(--ink)}
-  summary{font-weight:800;cursor:pointer;font-size:17px}
-  details p{margin-top:10px;line-height:1.55}
+  .faq details{background:var(--cream);border:3px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink);padding:16px 20px;margin-bottom:12px}
+  .faq summary{font-weight:800;cursor:pointer;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"»";font-size:22px;line-height:1;transition:transform .15s}
+  .faq details[open] summary::after{transform:rotate(90deg)}
+  .faq details p{margin-top:12px;line-height:1.6;font-weight:600}
 
-  footer{border-top:3px solid var(--ink);padding:34px 0 44px;text-align:center;font-weight:700}
-  footer .links{display:flex;gap:18px;justify-content:center;margin-bottom:14px;flex-wrap:wrap}
-  @media(max-width:560px){.hero{padding-top:40px}.mint-box{padding:22px}}
+  footer{background:var(--pink);border-top:3px solid var(--ink);margin-top:56px;padding:44px 0 52px}
+  footer .flogo{font-size:clamp(48px,10vw,84px);font-weight:900;letter-spacing:2px;-webkit-text-stroke:2.5px var(--ink);text-shadow:5px 5px 0 var(--ink);line-height:1}
+  footer .flogo .b1{color:var(--red)} footer .flogo .b2{color:var(--teal)} footer .flogo .b3{color:var(--cream)}
+  footer .flogo .b4{color:var(--magenta)} footer .flogo .b5{color:var(--orange)} footer .flogo .b6{color:var(--yellow)}
+  footer nav{margin-top:24px;display:grid;gap:10px}
+  footer nav a{font-weight:800;font-size:18px;text-decoration:none}
+  footer nav a:hover{text-decoration:underline}
+  footer .fine{margin-top:28px;font-weight:700}
 </style>
 </head>
 <body>
@@ -90,62 +115,88 @@
 <header>
   <div class="wrap nav">
     <a class="logo" href="#"><img src="nft/101.webp" alt="Blokki">BLOKKI</a>
-    <nav class="nav-links">
-      <a href="#gallery">Gallery</a>
-      <a href="#mint">Mint</a>
-      <a href="#how">How to mint</a>
-      <a href="#faq">FAQ</a>
-      <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener">X / Twitter</a>
-    </nav>
+    <div class="nav-right">
+      <button class="btn dark" id="connectBtnTop">Connect Wallet</button>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
   </div>
+  <nav class="menu" id="menu">
+    <a href="#mint">Mint</a>
+    <a href="#checker">Blokki Checker</a>
+    <a href="#how">How to mint</a>
+    <a href="#faq">Blokki Guide</a>
+    <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener">X ↗</a>
+  </nav>
 </header>
 
-<div class="wrap hero">
-  <div class="halo"></div>
+<div class="hero">
+  <img class="sticker s1" src="nft/2222.webp" alt="">
+  <img class="sticker s2" src="nft/2139.webp" alt="">
   <h1><span class="b1">B</span><span class="b2">L</span><span class="b3">O</span><span class="b4">K</span><span class="b5">K</span><span class="b6">I</span></h1>
-  <p class="tag">2,222 voxel builders on a lime-green halo 🧱</p>
-  <p class="sub">Each one watched over by a tiny foreman on its shoulder. Built block by block on <b>Robinhood Chain</b>.</p>
+  <p class="tag">Every Blokki has a foreman.<br>Built block by block.</p>
   <div class="hero-cta">
-    <a class="btn" href="#mint">Mint Blokki</a>
-    <a class="btn light" href="https://x.com/BlokkiNft" target="_blank" rel="noopener">Follow @BlokkiNft</a>
+    <a class="btn" href="#mint">⚡ Mint Blokki</a>
+    <a class="btn light" href="https://x.com/BlokkiNft" target="_blank" rel="noopener">Join GTD list</a>
   </div>
-  <div class="hero-row">
-    <img src="nft/101.webp" alt="Blokki #101 Ruby Fox">
-    <img src="nft/2222.webp" alt="Blokki #2222 Charcoal Pirate">
-    <img src="nft/1.webp" alt="Blokki #1 Teal Mohawk">
-  </div>
-  <div class="stats">
-    <div class="stat"><b>2,222</b><span>Total supply</span></div>
-    <div class="stat"><b>79</b><span>Species</span></div>
-    <div class="stat"><b>4663</b><span>Robinhood Chain ID</span></div>
+  <div class="hero-char">
+    <img class="main" id="heroImg" src="nft/101.webp" alt="Blokki #101">
+    <button class="shuffle" id="shuffleBtn" aria-label="Shuffle Blokki">⇄</button>
   </div>
 </div>
 
-<section id="gallery">
+<div class="stats">
   <div class="wrap">
-    <h2>Meet the builders</h2>
-    <p class="lead">Foxes, pirates, dragons, skeletons, unicorns — every Blokki is built from voxel bricks, with its own species, headwear, glasses, outfit and expression. And yes, the tiny foreman is always on duty.</p>
-    <div class="gallery" id="galleryGrid"></div>
+    <div class="stat"><span class="ast">✳</span>2,222 Blokkies</div>
+    <div class="stat"><span class="ast">✳</span>Robinhood Chain</div>
+    <div class="stat"><span class="ast">✳</span>79 Species</div>
+    <div class="stat"><span class="ast">✳</span>Tiny Foreman</div>
   </div>
-</section>
+</div>
 
 <section id="mint">
   <div class="wrap">
     <h2>Mint</h2>
-    <p class="lead">GTD free mint list is open on X. Contract address and mint phases will be announced by <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener"><b>@BlokkiNft</b></a> — only trust links from the official account.</p>
-    <div class="mint-box">
-      <span class="phase" id="phaseLabel">GTD FREE MINT — COMING SOON</span>
+    <p class="lead">2,222 voxel builders. GTD free mint first — contract address announced by <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener"><b>@BlokkiNft</b></a> only.</p>
+    <div class="card">
+      <img class="corner" src="nft/2139.webp" alt="">
       <div class="supply"><span id="mintedCount">0</span> / 2,222 minted</div>
       <div class="bar"><i id="supplyBar"></i></div>
-      <div id="walletStatus">Wallet not connected</div>
+      <div class="phase-row">
+        <div><b>GTD Free Mint</b><div class="when mono">Whitelist wallets · date TBA on X</div></div>
+        <span class="badge soon">Coming soon</span>
+      </div>
+      <div class="phase-row">
+        <div><b>Public Mint</b><div class="when mono">Everyone · after GTD</div></div>
+        <span class="badge tba">TBA</span>
+      </div>
+      <div id="walletStatus" style="margin-top:20px">Wallet not connected</div>
       <div class="stepper">
         <button id="minus" aria-label="Decrease amount">−</button>
         <output id="amount">1</output>
         <button id="plus" aria-label="Increase amount">+</button>
       </div>
-      <button class="btn" id="connectBtn">Connect wallet</button>
-      <button class="btn" id="mintBtn" disabled>Mint</button>
-      <p class="mint-note" id="mintNote">Mint opens after the contract is deployed on Robinhood Chain (chain ID 4663, gas in ETH). This page will read the live minted count directly from the contract.</p>
+      <div class="stack">
+        <button class="btn" id="mintBtn" disabled>⚡ Mint</button>
+        <button class="btn light" id="connectBtn">Connect Wallet</button>
+      </div>
+      <p class="note">Mint opens after the contract is deployed on Robinhood Chain (chain ID 4663, gas in ETH). This page will read the live minted count directly from the contract.</p>
+    </div>
+  </div>
+</section>
+
+<section id="checker">
+  <div class="wrap">
+    <h2>Blokki Checker</h2>
+    <p class="lead">Look up any Blokki by number — no wallet needed.</p>
+    <div class="card blue">
+      <label class="small" for="checkInput">Blokki number</label>
+      <input type="text" id="checkInput" inputmode="numeric" placeholder="e.g. 101">
+      <p class="help mono">Robinhood Chain · Enter a Blokki number from 1 to 2,222</p>
+      <button class="btn dark" id="checkBtn" style="width:100%">Check Blokki</button>
+      <div id="checkResult">
+        <img id="checkImg" src="" alt="">
+        <p id="checkName"></p>
+      </div>
     </div>
   </div>
 </section>
@@ -154,70 +205,92 @@
   <div class="wrap">
     <h2>How to mint</h2>
     <p class="lead">Four steps, no hard hat required.</p>
-    <div class="steps">
-      <div class="step"><b class="num">1</b><h3>Get on the GTD list</h3><p>Follow <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener">@BlokkiNft</a>, like, retweet, quote the pinned post with your favorite trait, and drop your wallet.</p></div>
-      <div class="step"><b class="num">2</b><h3>Add Robinhood Chain</h3><p>Chain ID <b>4663</b>, gas token <b>ETH</b>. The connect button on this page will ask your wallet to switch automatically.</p></div>
-      <div class="step"><b class="num">3</b><h3>Connect &amp; mint</h3><p>Connect your wallet here, choose how many Blokki to build, and confirm. GTD wallets mint free during the GTD phase.</p></div>
-      <div class="step"><b class="num">4</b><h3>Meet your foreman</h3><p>Your Blokki appears in your wallet with full traits. Trade on marketplaces that support Robinhood Chain, like OpenSea.</p></div>
+    <div class="card pink">
+      <div class="phase-row" style="border-top:none"><div><b>1. Get on the GTD list</b><div class="when">Follow @BlokkiNft, like, retweet, quote the pinned post, drop your wallet.</div></div></div>
+      <div class="phase-row"><div><b>2. Add Robinhood Chain</b><div class="when">Chain ID 4663, gas in ETH. Connect here and your wallet switches automatically.</div></div></div>
+      <div class="phase-row"><div><b>3. Connect &amp; mint</b><div class="when">GTD wallets mint free during the GTD phase.</div></div></div>
+      <div class="phase-row"><div><b>4. Meet your foreman</b><div class="when">Your Blokki lands in your wallet with full traits, ready for OpenSea.</div></div></div>
     </div>
   </div>
 </section>
 
 <section id="faq">
   <div class="wrap">
-    <h2>FAQ</h2>
+    <h2>Blokki Guide</h2>
+    <p class="lead">Everything the foreman wants you to know.</p>
     <div class="faq">
       <details><summary>What is Blokki?</summary><p>A collection of 2,222 voxel brick-built characters — 79 species, each with its own headwear, glasses, outfit and expression, standing on a lime-green halo with a tiny construction foreman on its shoulder.</p></details>
       <details><summary>Which chain is Blokki on?</summary><p>Robinhood Chain, chain ID 4663. Gas is paid in ETH. Make sure your wallet is on the right network before minting.</p></details>
       <details><summary>How do I get a GTD free mint?</summary><p>Join the GTD list on X: follow @BlokkiNft, like, retweet, quote the pinned post with your favorite Blokki trait, and drop your wallet in the replies. The foreman picks the best builders.</p></details>
       <details><summary>Where is the contract address?</summary><p>It will be announced on the official X account and added to this page at deploy time. Never mint from a contract shared anywhere else.</p></details>
-      <details><summary>Where do the images and metadata live?</summary><p>All 2,222 images and metadata files are generated from the public repository and served from this site, so every Blokki's traits are verifiable before mint.</p></details>
+      <details><summary>Where do the images and metadata live?</summary><p>All 2,222 images and metadata files are generated from the public repository and served from this site, so every Blokki's traits are verifiable before mint. Try the Blokki Checker above.</p></details>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div class="links">
-      <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener">X / Twitter</a>
-      <a href="#gallery">Gallery</a>
+    <div class="flogo"><span class="b1">B</span><span class="b2">L</span><span class="b3">O</span><span class="b4">K</span><span class="b5">K</span><span class="b6">I</span></div>
+    <nav>
       <a href="#mint">Mint</a>
-      <a href="#faq">FAQ</a>
-    </div>
-    <p>BLOKKI © 2026 — Built block by block. 🧱</p>
+      <a href="#checker">Blokki Checker</a>
+      <a href="#faq">Blokki Guide</a>
+      <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener">X ↗</a>
+    </nav>
+    <p class="fine">BLOKKI © 2026 — Built block by block. 🧱</p>
   </div>
 </footer>
 
 <script>
 /* ===== Blokki config — filled in at contract deploy ===== */
 const CONFIG = {
-  contractAddress: "",              // Blokki ERC-721 on Robinhood Chain
-  chainId: 4663,                    // Robinhood Chain mainnet
+  contractAddress: "",
+  chainId: 4663,
   chainName: "Robinhood Chain",
   rpcUrl: "https://rpc.mainnet.chain.robinhood.com",
   explorerUrl: "https://robinhoodchain.blockscout.com",
   maxPerTx: 5
 };
 
-const GALLERY = [
-  [101,"Fox"],[2222,"Pirate"],[2139,"Skeleton"]
-];
-const grid = document.getElementById("galleryGrid");
-for (const [num, name] of GALLERY) {
-  const card = document.createElement("div");
-  card.className = "card";
-  card.innerHTML = `<img loading="lazy" src="nft/${num}.webp" alt="Blokki #${num} ${name}">
-    <div class="meta">Blokki #${num}<small>${name}</small></div>`;
-  grid.appendChild(card);
-}
+document.getElementById("burger").onclick = () =>
+  document.getElementById("menu").classList.toggle("open");
 
+/* Hero shuffle through the 3 showcase Blokkies */
+const SHOWCASE = [101, 2222, 2139];
+let heroIdx = 0;
+const heroImg = document.getElementById("heroImg");
+document.getElementById("shuffleBtn").onclick = () => {
+  heroIdx = (heroIdx + 1) % SHOWCASE.length;
+  heroImg.src = "nft/" + SHOWCASE[heroIdx] + ".webp";
+  heroImg.alt = "Blokki #" + SHOWCASE[heroIdx];
+};
+
+/* Blokki Checker */
+const checkBtn = document.getElementById("checkBtn");
+checkBtn.onclick = () => {
+  const n = parseInt(document.getElementById("checkInput").value, 10);
+  const box = document.getElementById("checkResult");
+  if (!n || n < 1 || n > 2222) {
+    box.style.display = "block";
+    document.getElementById("checkImg").style.display = "none";
+    document.getElementById("checkName").textContent = "Enter a number from 1 to 2,222.";
+    return;
+  }
+  const img = document.getElementById("checkImg");
+  img.style.display = "";
+  img.src = "nft/" + n + ".webp";
+  img.alt = "Blokki #" + n;
+  document.getElementById("checkName").textContent = "Blokki #" + n;
+  box.style.display = "block";
+};
+
+/* Mint stepper */
 let amount = 1, account = null;
 const amountOut = document.getElementById("amount");
 document.getElementById("minus").onclick = () => { amount = Math.max(1, amount - 1); amountOut.textContent = amount; };
 document.getElementById("plus").onclick = () => { amount = Math.min(CONFIG.maxPerTx, amount + 1); amountOut.textContent = amount; };
 
 const statusEl = document.getElementById("walletStatus");
-const connectBtn = document.getElementById("connectBtn");
 const mintBtn = document.getElementById("mintBtn");
 
 async function ensureChain() {
@@ -235,19 +308,23 @@ async function ensureChain() {
   }
 }
 
-connectBtn.onclick = async () => {
+async function connect() {
   if (!window.ethereum) { statusEl.textContent = "No wallet found — install MetaMask or open in a wallet browser."; return; }
   try {
     await ensureChain();
     const accounts = await window.ethereum.request({ method: "eth_requestAccounts" });
     account = accounts[0];
-    statusEl.textContent = "Connected: " + account.slice(0, 6) + "…" + account.slice(-4) + " on Robinhood Chain";
-    connectBtn.textContent = "Wallet connected";
+    const short = account.slice(0, 6) + "…" + account.slice(-4);
+    statusEl.textContent = "Connected: " + short + " on Robinhood Chain";
+    document.getElementById("connectBtn").textContent = short;
+    document.getElementById("connectBtnTop").textContent = short;
     if (CONFIG.contractAddress) mintBtn.disabled = false;
   } catch (e) {
     statusEl.textContent = "Connection cancelled.";
   }
-};
+}
+document.getElementById("connectBtn").onclick = connect;
+document.getElementById("connectBtnTop").onclick = connect;
 
 mintBtn.onclick = () => {
   if (!CONFIG.contractAddress) return;
