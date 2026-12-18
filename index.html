@@ -414,8 +414,9 @@ const CONFIG = {
   maxPerTx: 5
 };
 
-document.getElementById("burger").onclick = () =>
-  document.getElementById("menu").classList.toggle("open");
+const menuEl = document.getElementById("menu");
+document.getElementById("burger").onclick = () => menuEl.classList.toggle("open");
+menuEl.querySelectorAll("a").forEach(a => a.onclick = () => menuEl.classList.remove("open"));
 
 const items = ["🧱 2,222 BLOKKIES","👷 TINY FOREMAN","🌈 79 SPECIES","⛓️ ROBINHOOD CHAIN","⚡ GTD FREE MINT","🦄 BUILT BLOCK BY BLOCK"];
 const track = document.getElementById("marqueeTrack");
