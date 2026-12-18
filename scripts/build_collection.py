@@ -27,8 +27,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 COLLECTION_NAME = os.environ.get("COLLECTION_NAME", "Blokki")
-IMAGE_BASE_URL = os.environ.get("IMAGE_BASE_URL", "https://blokki.xyz/nft").rstrip("/")
-EXTERNAL_URL = os.environ.get("EXTERNAL_URL", "https://blokki.xyz/")
+IMAGE_BASE_URL = os.environ.get("IMAGE_BASE_URL", "https://blokki.xyz/nft").replace("blokki.fun", "blokki.xyz").rstrip("/")
+EXTERNAL_URL = os.environ.get("EXTERNAL_URL", "https://blokki.xyz/").replace("blokki.fun", "blokki.xyz")
 SUPPLY = int(os.environ.get("SUPPLY", "2222"))
 
 FILENAME_RE = re.compile(r"^(\d+)-(.+)\.webp\.b64$")
