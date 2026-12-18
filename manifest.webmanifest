@@ -1,0 +1,14 @@
+{
+  "name": "BLOKKI — 2,222 Voxel Builders",
+  "short_name": "BLOKKI",
+  "description": "2,222 voxel builders on Robinhood Chain. Every Blokki has a foreman.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#9cca02",
+  "theme_color": "#9cca02",
+  "icons": [
+    { "src": "nft/101.webp", "sizes": "1024x1024", "type": "image/webp", "purpose": "any" },
+    { "src": "nft/101.webp", "sizes": "512x512", "type": "image/webp", "purpose": "maskable" }
+  ]
+}
