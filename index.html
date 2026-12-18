@@ -157,6 +157,8 @@
   .gtd-step{display:flex;gap:14px;align-items:flex-start;background:rgba(255,246,220,.1);border:3px solid rgba(255,246,220,.85);border-radius:18px;padding:16px 18px;font-weight:800;line-height:1.5}
   .gtd-step .n{flex:none;width:40px;height:40px;border-radius:50%;border:3px solid var(--ink);display:inline-flex;align-items:center;justify-content:center;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:19px;color:var(--ink);box-shadow:3px 3px 0 rgba(0,0,0,.6)}
   #gtdMsg{font-weight:900;margin-top:14px;line-height:1.5}
+  #gtdCheckMsg{font-weight:900;margin-top:16px;line-height:1.55;font-size:18px}
+  #checker .lead{color:var(--ink)}
   #how{background:
       radial-gradient(circle at 94% 8%,rgba(255,46,136,.42),transparent 44%),
       radial-gradient(circle at 4% 96%,rgba(139,61,255,.34),transparent 44%),
@@ -246,6 +248,7 @@
     <nav class="nav-links">
       <a href="#mint">Mint</a>
       <a href="#gtd">Submit GTD</a>
+      <a href="#checker">GTD Checker</a>
     <a href="#how">How to mint</a>
       <a href="#faq">Guide</a>
       <a href="whitepaper.html">Whitepaper</a>
@@ -257,6 +260,7 @@
   <nav class="menu" id="menu">
     <a href="#mint">Mint</a>
     <a href="#gtd">Submit GTD</a>
+    <a href="#checker">GTD Checker</a>
     <a href="#how">How to mint</a>
     <a href="#faq">Guide</a>
     <a href="whitepaper.html">Whitepaper</a>
@@ -365,6 +369,23 @@
   </div>
 </section>
 
+<section id="checker">
+  <div class="wrap">
+    <span class="kicker" style="background:var(--teal);color:#fff">🔍 GTD Checker</span>
+    <h2>Are you on the GTD list?</h2>
+    <p class="lead">Paste your wallet and the foreman will check the list. 1,444 GTD free mint spots — mint opens Dec 19 on Robinhood Chain.</p>
+    <div class="card" style="color:var(--ink);max-width:640px">
+      <label class="small" for="gtdCheckWallet">Your wallet (Robinhood Chain / EVM)</label>
+      <input type="text" id="gtdCheckWallet" placeholder="0x..." autocomplete="off" spellcheck="false" style="font-size:18px">
+      <div class="stack">
+        <button class="btn pink" id="gtdCheckBtn">🔍 Check my GTD status</button>
+      </div>
+      <p id="gtdCheckMsg"></p>
+      <p class="note">Not on the list yet? <a href="#gtd"><b>Submit your GTD wallet</b></a> above — follow, like, retweet, quote, then paste your wallet.</p>
+    </div>
+  </div>
+</section>
+
 <section id="how">
   <div class="wrap">
     <span class="kicker">👷 Guide</span>
@@ -406,6 +427,7 @@
       </div>
       <nav>
         <a href="#mint">Mint</a>
+        <a href="#checker">GTD Checker</a>
             <a href="#faq">Guide</a>
         <a href="whitepaper.html">Whitepaper</a>
         <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener">X ↗</a>
@@ -535,6 +557,43 @@ try {
     document.getElementById("gtdX").value = saved.x || "";
     gtdMsg.textContent = "✅ Your GTD entry is saved on this device.";
   }
+} catch (e) {}
+
+/* GTD checker */
+const gtdCheckMsg = document.getElementById("gtdCheckMsg");
+let gtdListCache = null;
+async function loadGtdList() {
+  if (gtdListCache) return gtdListCache;
+  const res = await fetch("gtd-allowlist.json?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error("list unavailable");
+  gtdListCache = await res.json();
+  return gtdListCache;
+}
+async function checkGtd() {
+  const wallet = document.getElementById("gtdCheckWallet").value.trim();
+  if (!gtdValid(wallet)) { gtdCheckMsg.textContent = "⚠️ Wallet address is not valid — it must start with 0x and be 42 characters."; return; }
+  gtdCheckMsg.textContent = "⏳ Checking the foreman's list...";
+  try {
+    const data = await loadGtdList();
+    const wallets = (data.wallets || []).map(w => String(w).toLowerCase());
+    if (!data.published || wallets.length === 0) {
+      gtdCheckMsg.textContent = "⏳ The GTD list is not published yet. Submit your wallet above and check back — winners are announced by @BlokkiNft before mint opens Dec 19.";
+      return;
+    }
+    if (wallets.includes(wallet.toLowerCase())) {
+      gtdCheckMsg.textContent = "✅ You're GTD, builder! This wallet is on the list — your free mint is guaranteed when mint opens Dec 19. See you at the wall. 🧱";
+    } else {
+      gtdCheckMsg.textContent = "❌ This wallet is not on the GTD list. You can still try FCFS and Public, or submit your wallet above while the list is open.";
+    }
+  } catch (e) {
+    gtdCheckMsg.textContent = "⚠️ Could not load the GTD list right now — try again in a minute.";
+  }
+}
+document.getElementById("gtdCheckBtn").onclick = checkGtd;
+document.getElementById("gtdCheckWallet").addEventListener("keydown", e => { if (e.key === "Enter") checkGtd(); });
+try {
+  const savedCheck = JSON.parse(localStorage.getItem("blokki-gtd") || "null");
+  if (savedCheck && savedCheck.wallet) document.getElementById("gtdCheckWallet").value = savedCheck.wallet;
 } catch (e) {}
 
 mintBtn.onclick = () => {
