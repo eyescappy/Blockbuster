@@ -12,8 +12,8 @@ Outputs (committed back by the workflow):
 
 Config via environment (all optional):
   COLLECTION_NAME   default "Blokki"
-  IMAGE_BASE_URL    default "https://blokki.fun/nft"
-  EXTERNAL_URL      default "https://blokki.fun/"
+  IMAGE_BASE_URL    default "https://blokki.xyz/nft"
+  EXTERNAL_URL      default "https://blokki.xyz/"
   SUPPLY            default 2222
 """
 
@@ -27,8 +27,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 COLLECTION_NAME = os.environ.get("COLLECTION_NAME", "Blokki")
-IMAGE_BASE_URL = os.environ.get("IMAGE_BASE_URL", "https://blokki.fun/nft").rstrip("/")
-EXTERNAL_URL = os.environ.get("EXTERNAL_URL", "https://blokki.fun/")
+IMAGE_BASE_URL = os.environ.get("IMAGE_BASE_URL", "https://blokki.xyz/nft").rstrip("/")
+EXTERNAL_URL = os.environ.get("EXTERNAL_URL", "https://blokki.xyz/")
 SUPPLY = int(os.environ.get("SUPPLY", "2222"))
 
 FILENAME_RE = re.compile(r"^(\d+)-(.+)\.webp\.b64$")

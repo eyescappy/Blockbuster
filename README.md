@@ -10,6 +10,6 @@ foreman on its shoulder.
 - `scripts/build_collection.py` — decoder + metadata builder
   (`.github/workflows/decode-and-metadata.yml` runs it and commits the output)
 
-Metadata image URLs default to `https://blokki.fun/nft/<num>.webp` and can be
+Metadata image URLs default to `https://blokki.xyz/nft/<num>.webp` and can be
 changed without code edits via the `IMAGE_BASE_URL` / `EXTERNAL_URL` /
 `COLLECTION_NAME` repository variables, then re-running the workflow.
