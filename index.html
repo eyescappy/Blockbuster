@@ -261,7 +261,7 @@
   <img class="float f1" src="nft/2222.webp" alt="">
   <img class="float f2" src="nft/2139.webp" alt="">
   <div class="wrap">
-    <span class="badge-top"><span class="dot"></span> Robinhood Chain · Chain ID 4663</span>
+    <span class="badge-top"><span class="dot"></span> Mint opens Sat, Dec 19 · Robinhood Chain</span>
     <h1><i class="c1">B</i><i class="c2">L</i><i class="c3">O</i><i class="c4">K</i><i class="c5">K</i><i class="c6">I</i></h1>
     <p class="tag">Every Blokki has a <span class="hl">foreman</span>.<br>Built block by block.</p>
     <p class="sub">2,222 voxel builders — 79 species, each with its own headwear, glasses, outfit and expression, and a tiny construction foreman on its shoulder.</p>
@@ -283,14 +283,15 @@
   <div class="wrap">
     <span class="kicker">⚡ Mint</span>
     <h2>Build your Blokki</h2>
-    <p class="lead">GTD free mint first. The contract address is announced only by <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener"><b>@BlokkiNft</b></a> and on this page — never mint from a contract shared anywhere else.</p>
+    <p class="lead"><b>Mint opens Saturday, December 19, 2026.</b> GTD free mint first. The contract address is announced only by <a href="https://x.com/BlokkiNft" target="_blank" rel="noopener"><b>@BlokkiNft</b></a> and on this page — never mint from a contract shared anywhere else.</p>
     <div class="mint-grid">
       <div class="card">
-        <div class="supply"><span id="mintedCount">0</span> / 2,222 minted</div>
+        <div class="supply">⏰ Mint opens in <span id="countdown">—</span></div>
+        <div class="supply" style="font-size:20px"><span id="mintedCount">0</span> / 2,222 minted</div>
         <div class="bar"><i id="supplyBar"></i></div>
         <div class="phase-row">
-          <div><b>GTD Free Mint</b><div class="when mono">Whitelist wallets · date TBA on X</div></div>
-          <span class="badge soon">Coming soon</span>
+          <div><b>GTD Free Mint</b><div class="when mono">Whitelist wallets · Sat, Dec 19, 2026</div></div>
+          <span class="badge soon">Opens Dec 19</span>
         </div>
         <div class="phase-row">
           <div><b>Public Mint</b><div class="when mono">Everyone · after GTD</div></div>
@@ -472,6 +473,19 @@ async function connect() {
 document.getElementById("connectBtn").onclick = connect;
 document.getElementById("connectBtnTop").onclick = connect;
 
+
+
+/* Countdown to mint open: Dec 19, 2026 00:00 WIB */
+const MINT_OPEN = new Date("2026-12-19T00:00:00+07:00").getTime();
+const cdEl = document.getElementById("countdown");
+function tickCd() {
+  const diff = MINT_OPEN - Date.now();
+  if (diff <= 0) { cdEl.textContent = "MINT IS OPEN! 🎉"; return; }
+  const d = Math.floor(diff / 86400000), h = Math.floor(diff / 3600000) % 24,
+        m = Math.floor(diff / 60000) % 60, sec = Math.floor(diff / 1000) % 60;
+  cdEl.textContent = (d ? d + "d " : "") + h + "h " + m + "m " + sec + "s";
+}
+tickCd(); setInterval(tickCd, 1000);
 
 /* GTD submit */
 const gtdMsg = document.getElementById("gtdMsg");
