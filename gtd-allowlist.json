@@ -1,6 +1,8 @@
 {
   "published": false,
   "updated": null,
-  "note": "Blokki GTD allowlist. Fill wallets with the final GTD wallet addresses and set published to true to activate the GTD checker on blokki.xyz.",
+  "note": "Blokki GTD + FCFS allowlists. Fill gtd (max 1444) and fcfs (max 444) with final wallet addresses and set published to true to activate the checker on blokki.xyz.",
+  "gtd": [],
+  "fcfs": [],
   "wallets": []
 }
