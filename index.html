@@ -378,6 +378,9 @@
         <button class="btn pink" id="gtdCheckBtn">🔍 Check my GTD status</button>
       </div>
       <p id="gtdCheckMsg"></p>
+      <div class="stack" id="gtdShareWrap" style="display:none">
+        <a class="btn" id="gtdShareBtn" href="#" target="_blank" rel="noopener" style="text-align:center;background:#000;color:#fff">𝕏 Share my result</a>
+      </div>
       <p class="note">Not on the list yet? <a href="#gtd"><b>Submit your GTD wallet</b></a> above — follow, like, retweet, quote, then paste your wallet.</p>
     </div>
   </div>
@@ -526,6 +529,12 @@ function gtdValid(wallet) { return /^0x[0-9a-fA-F]{40}$/.test(wallet); }
 
 /* GTD checker */
 const gtdCheckMsg = document.getElementById("gtdCheckMsg");
+function setShare(text) {
+  const wrap = document.getElementById("gtdShareWrap");
+  if (!text) { wrap.style.display = "none"; return; }
+  document.getElementById("gtdShareBtn").href = "https://x.com/intent/post?text=" + encodeURIComponent(text);
+  wrap.style.display = "grid";
+}
 let gtdListCache = null;
 async function loadGtdList() {
   if (gtdListCache) return gtdListCache;
@@ -536,6 +545,7 @@ async function loadGtdList() {
 }
 async function checkGtd() {
   const wallet = document.getElementById("gtdCheckWallet").value.trim();
+  setShare(null);
   if (!gtdValid(wallet)) { gtdCheckMsg.textContent = "⚠️ Wallet address is not valid — it must start with 0x and be 42 characters."; return; }
   gtdCheckMsg.textContent = "⏳ Checking the foreman's list...";
   try {
@@ -548,10 +558,13 @@ async function checkGtd() {
     }
     if (gtd.includes(wallet.toLowerCase())) {
       gtdCheckMsg.textContent = "✅ You're GTD, builder! This wallet is on the GTD list — your free mint is guaranteed when mint opens Dec 19. See you at the wall. 🧱";
+      setShare("I\u0027m GTD for @BlokkiNft 🧱✅\n\n2,222 voxel builders on Robinhood Chain — every Blokki has a foreman.\n\nCheck your wallet 👇\nhttps://blokki.xyz/#checker");
     } else if (fcfs.includes(wallet.toLowerCase())) {
       gtdCheckMsg.textContent = "⚡ You're FCFS, builder! This wallet is on the FCFS list — first come, first served after GTD. Be fast when your phase opens. 🧱";
+      setShare("I\u0027m FCFS for @BlokkiNft 🧱⚡\n\n2,222 voxel builders on Robinhood Chain — every Blokki has a foreman.\n\nCheck your wallet 👇\nhttps://blokki.xyz/#checker");
     } else {
       gtdCheckMsg.textContent = "❌ This wallet is not on the GTD or FCFS list. You can still try Public, or submit your wallet above while the list is open.";
+      setShare("Checking my @BlokkiNft status 🧱\n\n2,222 voxel builders on Robinhood Chain — GTD free mint, FCFS, then Public.\n\nCheck your wallet 👇\nhttps://blokki.xyz/#checker");
     }
   } catch (e) {
     gtdCheckMsg.textContent = "⚠️ Could not load the GTD list right now — try again in a minute.";
