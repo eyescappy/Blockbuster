@@ -369,8 +369,8 @@
 <section id="checker">
   <div class="wrap">
     <span class="kicker" style="background:var(--teal);color:#fff">🔍 GTD Checker</span>
-    <h2>Are you on the GTD list?</h2>
-    <p class="lead">Paste your wallet and the foreman will check the list. 1,444 GTD free mint spots — mint opens Dec 19 on Robinhood Chain.</p>
+    <h2>GTD or FCFS — check your wallet</h2>
+    <p class="lead">Paste your wallet and the foreman will check both lists. 1,444 GTD free mint spots + 444 FCFS spots — mint opens Dec 19 on Robinhood Chain.</p>
     <div class="card" style="color:var(--ink);max-width:640px">
       <label class="small" for="gtdCheckWallet">Your wallet (Robinhood Chain / EVM)</label>
       <input type="text" id="gtdCheckWallet" placeholder="0x..." autocomplete="off" spellcheck="false" style="font-size:18px">
@@ -540,15 +540,18 @@ async function checkGtd() {
   gtdCheckMsg.textContent = "⏳ Checking the foreman's list...";
   try {
     const data = await loadGtdList();
-    const wallets = (data.wallets || []).map(w => String(w).toLowerCase());
-    if (!data.published || wallets.length === 0) {
+    const gtd = (data.gtd || data.wallets || []).map(w => String(w).toLowerCase());
+    const fcfs = (data.fcfs || []).map(w => String(w).toLowerCase());
+    if (!data.published || (gtd.length === 0 && fcfs.length === 0)) {
       gtdCheckMsg.textContent = "⏳ The GTD list is not published yet. Submit your wallet above and check back — winners are announced by @BlokkiNft before mint opens Dec 19.";
       return;
     }
-    if (wallets.includes(wallet.toLowerCase())) {
-      gtdCheckMsg.textContent = "✅ You're GTD, builder! This wallet is on the list — your free mint is guaranteed when mint opens Dec 19. See you at the wall. 🧱";
+    if (gtd.includes(wallet.toLowerCase())) {
+      gtdCheckMsg.textContent = "✅ You're GTD, builder! This wallet is on the GTD list — your free mint is guaranteed when mint opens Dec 19. See you at the wall. 🧱";
+    } else if (fcfs.includes(wallet.toLowerCase())) {
+      gtdCheckMsg.textContent = "⚡ You're FCFS, builder! This wallet is on the FCFS list — first come, first served after GTD. Be fast when your phase opens. 🧱";
     } else {
-      gtdCheckMsg.textContent = "❌ This wallet is not on the GTD list. You can still try FCFS and Public, or submit your wallet above while the list is open.";
+      gtdCheckMsg.textContent = "❌ This wallet is not on the GTD or FCFS list. You can still try Public, or submit your wallet above while the list is open.";
     }
   } catch (e) {
     gtdCheckMsg.textContent = "⚠️ Could not load the GTD list right now — try again in a minute.";
